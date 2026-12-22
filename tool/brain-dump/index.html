@@ -506,23 +506,21 @@
   }
 
   document.getElementById('btn-copy').addEventListener('click', function () {
-    saveNow();
-    var url = location.href;
-    function fallback() {
-      var ta = document.createElement('textarea');
-      ta.value = url;
-      document.body.appendChild(ta);
-      ta.select();
-      try { document.execCommand('copy'); toast('已複製網址'); }
-      catch (e) { toast('複製失敗，請手動複製網址列'); }
-      ta.remove();
-    }
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(url).then(function () { toast('已複製網址'); }, fallback);
-    } else {
-      fallback();
-    }
-  });
+  saveNow();
+  var url = location.href;
+
+  function manualCopy() {
+    window.prompt('無法自動複製，請手動複製以下網址：', url);
+  }
+
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(url).then(function () {
+      toast('已複製網址');
+    }, manualCopy);
+  } else {
+    manualCopy();
+  }
+});
 
   document.getElementById('btn-clear').addEventListener('click', function () {
     if (!confirm('確定要清空全部內容嗎？')) return;
