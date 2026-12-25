@@ -5,7 +5,7 @@ import {Card} from '../schemas.js';
 const SideProjects = [
     new Card(
         "🚶 Been Play (到處看展覽)",
-        "https://img93.pixhost.to/images/853/445466445_snipaste_2022-10-07_19-13-44.png",
+        "https://img3.pixhost.to/images/8178/834074249_snipaste_2026-12-25_23-58-40.png",
         `<ul>
     <li><strong>自動化資料採集</strong>：使用 Python 網路爬蟲針對多個博物館、文創園區、藝廊及展覽平台進行資料抓取、清洗與結構化儲存。</li>
     <li><strong>輕量化自動更新</strong>：透過 GitHub Actions 排程定時觸發爬蟲執行。專案不使用後端資料庫，全量展覽資訊皆儲存為純 <code>.json</code> 檔案。</li>
@@ -26,26 +26,21 @@ const SideProjects = [
         true
     ),
     new Card(
-        "🕵️ Let Me Have a Look This Company (讓我看看！ 這家公司！)",
-        "https://img93.pixhost.to/images/853/445466443_snipaste_2022-10-07_19-12-55.png",
+        "🕵️ Peek Co (讓我先瞄一眼...這家公司)",
+        "https://img3.pixhost.to/images/8178/834073842_snipaste_2026-12-25_23-56-57.png",
         `<ul>
-                    <li>使用Python FastAPI，針對輸入的公司名稱/統一編號進行爬蟲</li>
+                    <li>使用Python FastAPI，針對輸入的統一編號進行爬蟲</li>
                     <li>爬蟲標的包含
                         <ul>
-                            <li><a href="https://announcement.mol.gov.tw/" target="_blank">違反勞動法令事業單位（雇主）查詢</a></li>
-                            <li><a href="https://findbiz.nat.gov.tw/fts/query/QueryBar/queryInit.do" target="_blank">商工登記公示資料查詢服務</a></li>
-                            <li><a href="https://www.etax.nat.gov.tw/etwmain/etw113w1/ban/query" target="_blank">財政部稅籍登記資料 (部分部署環境提供)</a></li>
-                            <li><a href="https://www.qollie.com" target="_blank">Qollie</a></li>
-                            <li><a href="https://www.goodjob.life" target="_blank">GoodJob</a></li>
-                            <li><a href="https://twjobs.net" target="_blank">台灣薪資情報網</a></li>
+                            <li><a href="https://findbiz.nat.gov.tw/fts/query/QueryBar/queryInit.do" target="_blank">經濟部 - 商工登記公示資料查詢</a></li>
+                            <li><a href="https://www.etax.nat.gov.tw/etwmain/etw113w1/ban/query" target="_blank">財政部 - 稅籍登記資料公示查詢</a></li>
+                            <li><a href="https://announcement.mol.gov.tw/" target="_blank">勞動部 - 違反勞動法令事業單位（雇主）查詢系統</a></li>
                         </ul>
-                    <li>另針對如 PTT、博弈關鍵字等 進行 Google Hacking Database GHDB 搜尋</li>
                     <li>服務部署於免費、提供試用的雲端空間</li>
                 </ul>`,
         [
-            {key: "deployed on Render", value: "https://let-me-have-a-look-this-company.onrender.com/"},
-            {key: "deployed on Koyeb", value: "https://obliged-chantal-justice-qaq-da54a405.koyeb.app/index"},
-
+            {key: "deployed on Render", value: "https://peekco.onrender.com/"},
+            {key: "deployed on Koyeb", value: "https://effective-mattie-justiceqaq-d11bdd4e.cloud.mistral.run/"},
         ],
         true
     )
